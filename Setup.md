@@ -11,6 +11,6 @@ This makes me think that the directory /usr/lib/avr/include/c++/4.9.2 would be a
 So the way to use this is to clone the repository and then link it in.
 I'm using:
 
-    ln -s /usr/lib/avr/include/c++/4.9.2 [Path to repo]/lib
+    ln -s [Path to repo]/lib /usr/lib/avr/include/c++/4.9.2
 
 after creating the c++ directory
